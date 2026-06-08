@@ -1,13 +1,112 @@
-body {
+/* Reset */
+* {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+  padding: 0;
+  box-sizing: border-box;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+/* Root Variables */
+:root {
+  --primary-color: #387ed1;
+  --secondary-color: #424242;
+  --text-color: #666;
+  --background-color: #fff;
+  --max-width: 1200px;
+}
+
+/* Global Styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Inter, Arial, sans-serif;
+  color: var(--text-color);
+  background: var(--background-color);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: 600;
+  margin-bottom: 0;
+  color: #424242;
+}
+ul,
+ol {
+  list-style: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  background: none;
+  font-family: inherit;
+}
+
+input,
+textarea,
+select {
+  outline: none;
+  font-family: inherit;
+}
+
+/* Reusable Container */
+.container {
+  width: 90%;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+/* Section Spacing */
+.section {
+  padding: 40px 0;
+}
+
+/* Common Button */
+.btn-primary {
+  background: var(--primary-color);
+  color: white;
+  padding: 12px 28px;
+  border-radius: 4px;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* Common Heading */
+.heading {
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: var(--secondary-color);
+}
+.nav-link{
+  margin-left: 40px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .heading {
+    font-size: 2rem;
+  }
+
+  .section {
+    padding: 60px 0;
+  }
 }

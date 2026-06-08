@@ -2,7 +2,7 @@ import React from 'react'
 
 function Hero() {
     return ( 
-        <div className='container'>
+        <div className='section container'>
             <div className='row text-center'>
                 <img src='/images/homeHero.png' alt='img' className='mb-5'/>
                 <h1 className='mt-5' >
